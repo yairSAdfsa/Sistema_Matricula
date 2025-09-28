@@ -1,0 +1,39 @@
+/* Navbar personalizado */
+.custom-navbar {
+    background-color: #0d6efd; /* Azul Bootstrap primario */
+    padding: 0.8rem 2rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.custom-navbar .navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .navbar-brand:hover {
+    color: #ffd700; /* Amarillo al pasar el mouse */
+}
+
+.custom-navbar .nav-link {
+    color: #ffffff;
+    margin-left: 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+}
+
+.custom-navbar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffd700;
+}
+
+.custom-navbar .navbar-toggler {
+    border-color: #fff;
+}
+
+.custom-navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255, 255, 255, 0.8%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
