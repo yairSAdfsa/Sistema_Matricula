@@ -1,7 +1,7 @@
 </div> <!-- cierre container -->
 
 <footer class="bg-light text-center py-3 mt-4 border-top">
-    <p class="mb-0">&copy; 2025 Gestion Academica - Todos los derechos reservados a Josue Zapata</p>
+    <p class="mb-0">&copy; 2025 Gestion Academica </p>
 </footer>
 
 <!-- Bootstrap JS -->
